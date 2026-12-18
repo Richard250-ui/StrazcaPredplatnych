@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Výstupy kompilácie
+[Bb]in/
+[Oo]bj/
+
+# Súbor s uloženými predplatnými (vytvára sa až pri spustení aplikácie)
+predplatne.txt
